@@ -1,385 +1,381 @@
 
-<!--
-  AZAD / LABS
-  Personal Engineering Portfolio
-  Software Engineering × Applied Intelligence
--->
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- AMAN AZAD | SOFTWARE ENGINEERING × APPLIED AI          -->
+<!-- ═══════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:18181b,100:27272a&height=210&text=AMAN%20AZAD.&fontSize=65&fontColor=fafafa&fontAlignY=43&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%C3%97%20APPLIED%20INTELLIGENCE&descSize=12&descAlignY=66" alt="Aman Azad — Software Engineering and Applied Intelligence"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,25:8b5cf6,50:ec4899,75:06b6d4,100:10b981&height=250&section=header&text=Aman%20Azad&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20AI&descSize=16&descAlignY=60" alt="Aman Azad"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Building+Production-Grade+Software;Engineering+Scalable+Backend+Systems;Developing+Autonomous+AI+Agents;Exploring+Distributed+Systems;Turning+Ideas+Into+Real+Products" alt="Animated introduction"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3500&pause=1500&color=A1A1AA&center=true&vCenter=true&width=850&height=45&lines=Building+products+that+people+use.;Engineering+systems+that+scale.;Making+AI+reliable%2C+useful+and+measurable." alt="Animated engineering focus"/>
+<a href="https://amanazad.dev">
+<img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/amanazads">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:azadaman1apl@gmail.com">
+<img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/amanazads?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p>
-  <a href="https://amanazad.dev"><b>Portfolio ↗</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/amanazads"><b>LinkedIn ↗</b></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:azadaman1apl@gmail.com"><b>Contact ↗</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/amanazads?tab=repositories"><b>Repositories ↗</b></a>
-</p>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/●_OPEN_TO_OPPORTUNITIES-18181b?style=flat-square&labelColor=18181b&color=18181b" alt="Open to opportunities"/>
+<img src="https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Building-Production_AI-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Based_in-India-F59E0B?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=amanazads&label=Profile+Views&color=6366f1&style=flat-square"/>
 
 </div>
 
 ---
 
-<table width="100%">
-<tr>
-<td width="68%" valign="top">
+## 👨‍💻 Engineering meets intelligence.
 
-<sub>01 / INTRODUCTION</sub>
+<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated developer workspace"/>
 
-## Software engineer.  
-## Systems thinker. Builder.
+I'm **Aman Azad**, a Software Engineer specializing in
+**Full-Stack Development, Backend Systems and Applied AI**.
 
-I'm **Aman Azad**, a software engineer working across
-full-stack development, backend architecture and applied AI.
+I build real-world software, optimize production systems
+and engineer intelligent applications that combine
+reliable software architecture with modern AI capabilities.
 
-I build real-world products, optimize production systems,
-and experiment with intelligent software that can reason,
-retrieve information and execute tasks reliably.
+- Founding Engineer & Technical Lead at **CKRIPT**
+- Software Engineering Intern at **Slydr**
+- Computer Science Engineering, **Panjab University**
+- Interested in distributed systems and production AI
+- Open-source mentor and contributor
 
-My work combines the ownership of an early-stage engineer
-with a curiosity for distributed systems and AI research.
+**My focus:** Build useful products. Solve difficult problems.
+Make systems faster, safer and more reliable.
 
-**Based in India · Computer Science Engineering · 2027**
-
-</td>
-<td width="32%" align="center">
-
-<img src="https://github.com/amanazads.png?size=400" width="190" alt="Aman Azad"/>
-
-<br/><br/>
-
-<sub>AMAN AZAD</sub>
-
-<br/>
-
-<sub>ENGINEER / BUILDER</sub>
-
-<br/><br/>
-
-<a href="https://amanazad.dev">amanazad.dev ↗</a>
-
-</td>
-</tr>
-</table>
+<br clear="both"/>
 
 ---
 
-<sub>02 / IMPACT</sub>
+## 📊 Engineering impact
 
-## Engineering, measured.
+<div align="center">
 
-<table width="100%">
+<table>
 <tr>
 <td width="25%" align="center">
+
+<img width="55" src="https://skillicons.dev/icons?i=redis"/>
 
 <h1>~60%</h1>
 
-<sub>RESPONSE TIME<br/>IMPROVEMENT</sub>
+Response time improvement
 
 </td>
 <td width="25%" align="center">
+
+<img width="55" src="https://skillicons.dev/icons?i=python"/>
 
 <h1>1,000</h1>
 
-<sub>AI COMMERCE<br/>SIMULATION CASES</sub>
+AI simulation cases
 
 </td>
 <td width="25%" align="center">
+
+<img width="55" src="https://skillicons.dev/icons?i=fastapi"/>
 
 <h1>160</h1>
 
-<sub>ADVERSARIAL<br/>AI SCENARIOS</sub>
+Adversarial AI scenarios
 
 </td>
 <td width="25%" align="center">
 
+<img width="55" src="https://skillicons.dev/icons?i=github"/>
+
 <h1>50+</h1>
 
-<sub>OPEN-SOURCE<br/>CONTRIBUTORS MENTORED</sub>
+Contributors mentored
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary>Additional engineering milestones</summary>
+<img src="https://img.shields.io/badge/Active_Users-100%2B-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Monthly_Orders-500%2B-10B981?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA_Problems-150%2B-F59E0B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open_Source_PRs-10%2B-EC4899?style=for-the-badge"/>
 
-<br/>
-
-| Milestone | Impact |
-|:---|---:|
-| Active application users | 100+ |
-| Monthly production orders | 500+ |
-| Reusable React components | 15+ |
-| DSA problems solved | 150+ |
-| Open-source pull requests | 10+ |
-| Universities served | 3 |
-
-</details>
+</div>
 
 ---
 
-<sub>03 / NOW</sub>
+## 💼 Currently building
 
-## Currently building.
-
-<table width="100%">
+<table>
 <tr>
-<td width="15%" align="center">
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/C-18181b?style=for-the-badge" alt="CKRIPT"/>
+<img src="https://img.shields.io/badge/CKRIPT-8B5CF6?style=for-the-badge&logoColor=white"/>
 
-</td>
-<td width="85%">
-
-### CKRIPT
-
-**Founding Engineer & Technical Lead**
+### Founding Engineer & Technical Lead
 
 Building AI-powered products for the creative and
 filmmaking industry.
 
-Working across backend architecture, full-stack
-development, database performance, real-time workflows
-and intelligent product experiences.
+- Full-stack production applications
+- Backend architecture and API design
+- Database optimization and caching
+- Real-time application workflows
+- AI-powered product experiences
 
-`Product Engineering` `Backend` `Applied AI`
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-<img src="https://img.shields.io/badge/S-18181b?style=for-the-badge" alt="Slydr"/>
+`React` `Node.js` `MongoDB` `Redis` `AI`
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-### Slydr
+<img src="https://img.shields.io/badge/SLYDR-EC4899?style=for-the-badge&logoColor=white"/>
 
-**Software Engineering Intern · Remote**
+### Software Engineering Intern
 
-Contributing to full-stack product development for
-a digital gifting platform.
+Contributing to full-stack product engineering
+for a digital gifting platform.
 
-`Full-Stack` `Product Development` `Software Engineering`
+- Full-stack software development
+- Product engineering
+- Application reliability
+- User experience improvements
 
-[Visit Slydr ↗](https://slydrapp.com)
+`Full-Stack` `Software Engineering`
+
+[Explore Slydr ↗](https://slydrapp.com)
 
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>Current learning and research workbench</b></summary>
-
-<br/>
-
-| Workstream | Focus |
-|:---|:---|
-| Production AI | Reliable agent orchestration |
-| Backend systems | Distributed execution and idempotency |
-| AI evaluation | Multilingual adversarial testing |
-| Infrastructure | Scalable application architecture |
-| Developer tooling | Engineering productivity |
-| Product engineering | Performance and user experience |
-
-</details>
 
 ---
 
-<sub>04 / PROJECT INDEX</sub>
-
-## Selected engineering work.
-
-Four projects exploring different problems across
-artificial intelligence, infrastructure and product engineering.
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<sub>001 — AI INFRASTRUCTURE</sub>
-
-## AgentPay
-
-**Autonomous AI Commerce Control Plane**
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=AgentPay&bg_color=18181b&title_color=c4b5fd&text_color=a1a1aa&icon_color=c4b5fd&border_color=27272a&border_radius=10" alt="AgentPay repository"/>
-
-Separating probabilistic AI reasoning from
-deterministic financial execution.
-
-**Engineering evidence**
-
-- 1,000 simulation cases
-- 13 deterministic policy rules
-- Explainable risk scoring
-- Distributed idempotency
-- Human approval workflows
-
-`FastAPI` `Node.js` `PostgreSQL` `Redis`
-
-[View source code ↗](https://github.com/amanazads/AgentPay)
-
-</td>
-<td width="50%" valign="top">
-
-<sub>002 — AGENTIC SYSTEMS</sub>
-
-## ResolveAI
-
-**Autonomous Customer Support**
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=Resolve-AI&bg_color=18181b&title_color=5eead4&text_color=a1a1aa&icon_color=5eead4&border_color=27272a&border_radius=10" alt="ResolveAI repository"/>
-
-An intelligent support agent that routes
-requests across retrieval, tools and human escalation.
-
-**Engineering evidence**
-
-- LangGraph orchestration
-- Retrieval-augmented generation
-- Context-aware tool calling
-- Conversational memory
-- Human escalation
-
-`Python` `LangGraph` `FAISS` `Gemini`
-
-[View source code ↗](https://github.com/amanazads/Resolve-AI)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>003 — AI RESEARCH</sub>
-
-## IndicGuard
-
-**Multilingual AI Safety Benchmark**
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=IndicGuard&bg_color=18181b&title_color=fcd34d&text_color=a1a1aa&icon_color=fcd34d&border_color=27272a&border_radius=10" alt="IndicGuard repository"/>
-
-Evaluating LLM safety and compliance
-across English and Indic languages.
-
-**Engineering evidence**
-
-- 160 adversarial scenarios
-- Four language variants
-- Automated safety evaluation
-- Cross-model comparison
-- Held-out benchmarking
-
-`Python` `Gemini` `Qwen` `LLM Evaluation`
-
-[View source code ↗](https://github.com/amanazads/IndicGuard)
-
-</td>
-<td width="50%" valign="top">
-
-<sub>004 — PRODUCT ENGINEERING</sub>
-
-## FlashBites
-
-**Real-Time Food Ordering Platform**
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=flashbites.shop&bg_color=18181b&title_color=f9a8d4&text_color=a1a1aa&icon_color=f9a8d4&border_color=27272a&border_radius=10" alt="FlashBites repository"/>
-
-A cross-platform ordering experience
-connecting customers, restaurants and delivery workflows.
-
-**Engineering evidence**
-
-- Real-time order tracking
-- REST API architecture
-- Authentication
-- Event-driven communication
-- Web and Android application
-
-`React` `Node.js` `MongoDB` `Socket.io`
-
-[Source code ↗](https://github.com/amanazads/flashbites.shop)
-· [Live product ↗](https://flashbites.shop)
-
-</td>
-</tr>
-</table>
-
-<br/>
+## 🧬 Engineering ecosystem
 
 <div align="center">
 
-[**Explore the complete project archive ↗**](https://github.com/amanazads?tab=repositories)
+```mermaid
+flowchart TD
+    A["AMAN AZAD"] --> B["Frontend"]
+    A --> C["Backend"]
+    A --> D["Artificial Intelligence"]
+    A --> E["Infrastructure"]
+
+    B --> B1["React · Next.js"]
+    B --> B2["TypeScript · Tailwind"]
+
+    C --> C1["Node.js · FastAPI"]
+    C --> C2["PostgreSQL · MongoDB"]
+    C --> C3["Redis · WebSockets"]
+
+    D --> D1["LangGraph · LangChain"]
+    D --> D2["RAG · Vector Search"]
+    D --> D3["Agents · LLM Evaluation"]
+
+    E --> E1["AWS · Docker"]
+    E --> E2["Git · CI/CD"]
+
+    classDef root fill:#6366f1,stroke:#a5b4fc,color:#ffffff
+    classDef frontend fill:#0e7490,stroke:#67e8f9,color:#ffffff
+    classDef backend fill:#047857,stroke:#6ee7b7,color:#ffffff
+    classDef ai fill:#7c3aed,stroke:#c4b5fd,color:#ffffff
+    classDef infra fill:#be185d,stroke:#f9a8d4,color:#ffffff
+
+    class A root
+    class B,B1,B2 frontend
+    class C,C1,C2,C3 backend
+    class D,D1,D2,D3 ai
+    class E,E1,E2 infra
+```
 
 </div>
 
 ---
 
-<sub>05 / ARCHITECTURE LAB</sub>
+## 🚀 Featured projects
 
-## Beyond the interface.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-I enjoy designing systems where software architecture,
-intelligence and reliability come together.
+<img src="https://img.shields.io/badge/01-AI_INFRASTRUCTURE-8B5CF6?style=flat-square"/>
+
+### 💳 AgentPay
+
+**Autonomous AI Commerce Control Plane**
+
+<a href="https://github.com/amanazads/AgentPay">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=AgentPay&bg_color=17132b&title_color=c4b5fd&text_color=e2e8f0&icon_color=a78bfa&border_color=8b5cf6&border_radius=12"/>
+</a>
+
+Separating probabilistic AI reasoning from
+deterministic financial execution.
+
+- 13 deterministic policy rules
+- Explainable risk scoring
+- Human-in-the-loop authorization
+- Distributed idempotency
+- 1,000-case simulation harness
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,python,fastapi,postgres,redis&perline=6"/>
+
+<br/><br/>
+
+[**Explore AgentPay ↗**](https://github.com/amanazads/AgentPay)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-AGENTIC_SYSTEMS-06B6D4?style=flat-square"/>
+
+### 🤖 ResolveAI
+
+**Autonomous AI Customer Support**
+
+<a href="https://github.com/amanazads/Resolve-AI">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=Resolve-AI&bg_color=10232c&title_color=67e8f9&text_color=e2e8f0&icon_color=22d3ee&border_color=06b6d4&border_radius=12"/>
+</a>
+
+An intelligent support agent routing requests
+across knowledge retrieval, tools and human escalation.
+
+- LangGraph orchestration
+- Retrieval-augmented generation
+- FAISS vector retrieval
+- Conversational memory
+- Human escalation
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,react&perline=6"/>
+
+<br/><br/>
+
+[**Explore ResolveAI ↗**](https://github.com/amanazads/Resolve-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-AI_RESEARCH-F59E0B?style=flat-square"/>
+
+### 🛡️ IndicGuard
+
+**Multilingual AI Safety Benchmark**
+
+<a href="https://github.com/amanazads/IndicGuard">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=IndicGuard&bg_color=292013&title_color=fcd34d&text_color=e2e8f0&icon_color=fbbf24&border_color=f59e0b&border_radius=12"/>
+</a>
+
+Evaluating LLM safety and compliance
+across English and Indic languages.
+
+- 160 adversarial scenarios
+- Four language variants
+- Automated safety judging
+- Cross-model evaluation
+- Held-out benchmarking
+
+<img src="https://skillicons.dev/icons?i=python,git,github&perline=6"/>
+
+<br/><br/>
+
+[**Explore IndicGuard ↗**](https://github.com/amanazads/IndicGuard)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04-PRODUCT_ENGINEERING-EC4899?style=flat-square"/>
+
+### ⚡ FlashBites
+
+**Real-Time Food Ordering Platform**
+
+<a href="https://github.com/amanazads/flashbites.shop">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amanazads&repo=flashbites.shop&bg_color=2a1524&title_color=f9a8d4&text_color=e2e8f0&icon_color=f472b6&border_color=ec4899&border_radius=12"/>
+</a>
+
+A cross-platform food ordering system
+connecting customers, restaurants and delivery workflows.
+
+- Real-time order tracking
+- REST API architecture
+- Secure authentication
+- Socket.io events
+- Web and Android application
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=6"/>
+
+<br/><br/>
+
+[**Repository ↗**](https://github.com/amanazads/flashbites.shop)
+· [**Live product ↗**](https://flashbites.shop)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/amanazads?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Projects-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 🏗️ Architecture in action
 
 <details open>
-<summary><b>01 — Reliable AI execution</b></summary>
+<summary><b>💜 AgentPay — AI authorization architecture</b></summary>
 
 <br/>
 
 ```mermaid
 flowchart LR
-    A([User Intent]) --> B[AI Reasoning]
-    B --> C{Policy Engine}
-    C -->|Authorized| D[Execution]
+    A([AI Agent]) --> B[Policy Engine]
+    B --> C{Risk Engine}
+    C -->|Low Risk| D[Execution]
     C -->|Review| E[Human Approval]
     C -->|Rejected| F[Safe Response]
     E --> D
-    D --> G[(Audit Trail)]
+    D --> G[Verification]
+    G --> H[(Audit Trail)]
 
-    classDef input fill:#18181b,stroke:#71717a,color:#fafafa
-    classDef ai fill:#25213b,stroke:#a78bfa,color:#e9d5ff
-    classDef execution fill:#142c29,stroke:#5eead4,color:#ccfbf1
-    classDef review fill:#302718,stroke:#fbbf24,color:#fef3c7
+    classDef agent fill:#7c3aed,stroke:#c4b5fd,color:#fff
+    classDef policy fill:#2563eb,stroke:#93c5fd,color:#fff
+    classDef execute fill:#059669,stroke:#6ee7b7,color:#fff
+    classDef review fill:#d97706,stroke:#fde68a,color:#fff
+    classDef reject fill:#dc2626,stroke:#fca5a5,color:#fff
 
-    class A,F,G input
-    class B,C ai
-    class D execution
+    class A agent
+    class B,C policy
+    class D,G,H execute
     class E review
+    class F reject
 ```
-
-**Reference project:** [AgentPay](https://github.com/amanazads/AgentPay)
-
-LLM reasoning should not directly control critical
-financial operations. Authorization, risk assessment,
-idempotency and verification belong in deterministic
-execution layers.
 
 </details>
 
 <details>
-<summary><b>02 — Intelligent agent orchestration</b></summary>
+<summary><b>💙 ResolveAI — Intelligent agent orchestration</b></summary>
 
 <br/>
 
 ```mermaid
 flowchart TD
-    A[User Request] --> B[Intent Classification]
+    A[User Query] --> B[Intent Detection]
     B --> C{LangGraph Router}
-    C --> D[Knowledge Retrieval]
+    C --> D[RAG Retrieval]
     C --> E[Business Tools]
     C --> F[General Response]
     C --> G[Human Escalation]
@@ -389,267 +385,243 @@ flowchart TD
     G --> H
     H --> I[(Conversation Memory)]
 
-    classDef core fill:#18181b,stroke:#71717a,color:#fafafa
-    classDef agent fill:#25213b,stroke:#a78bfa,color:#e9d5ff
-    classDef tool fill:#142c29,stroke:#5eead4,color:#ccfbf1
+    classDef input fill:#2563eb,stroke:#93c5fd,color:#fff
+    classDef router fill:#7c3aed,stroke:#c4b5fd,color:#fff
+    classDef retrieval fill:#0891b2,stroke:#67e8f9,color:#fff
+    classDef tool fill:#059669,stroke:#6ee7b7,color:#fff
+    classDef human fill:#d97706,stroke:#fde68a,color:#fff
 
-    class A,B,H,I core
-    class C agent
-    class D,E,F,G tool
+    class A,B input
+    class C router
+    class D,F retrieval
+    class E,H,I tool
+    class G human
 ```
-
-**Reference project:** [ResolveAI](https://github.com/amanazads/Resolve-AI)
-
-An effective agent needs controlled routing,
-context-aware retrieval, appropriate tools,
-memory and a reliable escalation mechanism.
 
 </details>
 
 <details>
-<summary><b>03 — Scalable product architecture</b></summary>
+<summary><b>💚 Backend engineering — Conceptual system design</b></summary>
 
 <br/>
 
 ```mermaid
-flowchart LR
-    A[Client] --> B[API Layer]
-    B --> C[Backend Services]
-    C --> D[(Database)]
-    C --> E[(Redis)]
-    C --> F[Real-Time Events]
-    C --> G[Background Workflows]
-    D --> H[Observability]
-    E --> H
-    G --> H
+flowchart TD
+    A[Web / Mobile Client] --> B[API Layer]
+    B --> C[Authentication]
+    C --> D[Backend Services]
+    D --> E[(PostgreSQL)]
+    D --> F[(MongoDB)]
+    D --> G[(Redis Cache)]
+    D --> H[WebSocket Events]
+    D --> I[Background Jobs]
+    I --> J[Cloud Infrastructure]
 
-    classDef core fill:#18181b,stroke:#71717a,color:#fafafa
-    classDef data fill:#142c29,stroke:#5eead4,color:#ccfbf1
+    classDef client fill:#2563eb,stroke:#93c5fd,color:#fff
+    classDef service fill:#7c3aed,stroke:#c4b5fd,color:#fff
+    classDef data fill:#059669,stroke:#6ee7b7,color:#fff
+    classDef cache fill:#dc2626,stroke:#fca5a5,color:#fff
+    classDef event fill:#d97706,stroke:#fde68a,color:#fff
 
-    class A,B,C,F,G,H core
-    class D,E data
+    class A,B client
+    class C,D service
+    class E,F data
+    class G cache
+    class H,I,J event
 ```
-
-A conceptual architecture representing the types
-of backend systems I enjoy building.
-
-Performance, reliability, secure access and
-maintainability are architectural requirements,
-not afterthoughts.
 
 </details>
 
 ---
 
-<sub>06 / TOOLKIT</sub>
+## 🛠️ Technology stack
 
-## Technologies in my workspace.
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="22%">
+### 💜 Programming Languages
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark"/>
 
-</td>
-<td>
+### 💙 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp&theme=dark" height="44" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,html,css&theme=dark"/>
 
-</td>
-</tr>
-<tr>
-<td>
+### 💚 Backend Development
 
-**Frontend**
-
-</td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,html,css&theme=dark" height="44" alt="Frontend"/>
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Backend**
-
-</td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="44" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
 
 <br/>
 
-<sub>REST APIs · WebSockets · JWT · Socket.io</sub>
+![REST](https://img.shields.io/badge/REST_API-10B981?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-06B6D4?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-EC4899?style=flat-square)
+![Socket.io](https://img.shields.io/badge/Socket.io-6366F1?style=flat-square&logo=socketdotio)
 
-</td>
-</tr>
-<tr>
-<td>
+### 🧡 Databases & Caching
 
-**Data**
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark"/>
 
-</td>
-<td>
+### ❤️ Cloud & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark" height="44" alt="Data"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git,github,githubactions,postman&theme=dark"/>
 
-<br/>
+### 🧠 Artificial Intelligence
 
-<sub>FAISS · ChromaDB · Vector Retrieval</sub>
+![LangGraph](https://img.shields.io/badge/LangGraph-8B5CF6?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-059669?style=for-the-badge&logo=langchain)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini)
+![RAG](https://img.shields.io/badge/RAG-EC4899?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-F59E0B?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-EF4444?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-6366F1?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-06B6D4?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-10B981?style=for-the-badge)
+![AI Safety](https://img.shields.io/badge/AI_Safety-F97316?style=for-the-badge)
 
-</td>
-</tr>
-<tr>
-<td>
-
-**Infrastructure**
-
-</td>
-<td>
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git,github,githubactions,postman&theme=dark" height="44" alt="Infrastructure"/>
-
-</td>
-</tr>
-<tr>
-<td>
-
-**Intelligence**
-
-</td>
-<td>
-
-`LangGraph` `LangChain` `Gemini` `RAG`
-
-`Tool Calling` `Agent Orchestration`
-
-`Conversational Memory` `LLM Evaluation`
-
-`Prompt Engineering` `AI Safety`
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-<sub>07 / LIVE ACTIVITY</sub>
+## 📈 Live GitHub analytics
 
-## Engineering in motion.
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amanazads&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=amanazads&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=F472B6&currStreakLabel=38BDF8&sideLabels=A78BFA&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amanazads&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F472B6&area=true&area_color=6366F1&hide_border=true&custom_title=Engineering%20Activity%20Timeline" alt="Contribution activity chart"/>
+
+</div>
+
+---
+
+## 🎨 Language & productivity analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanazads&theme=radical" alt="Repositories per language"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amanazads&theme=radical" alt="Most committed languages"/>
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanazads&theme=radical" alt="Contribution statistics"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amanazads&theme=radical&utcOffset=5.5" alt="Activity by time"/>
+
+<br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanazads&theme=radical" alt="GitHub activity overview"/>
+
+<br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanazads&layout=donut&theme=radical&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Language distribution donut chart"/>
+
+</div>
+
+---
+
+## 🌐 Contribution heatmap
 
 <div align="center">
 
 <a href="https://github.com/amanazads">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amanazads&bg_color=09090b&color=a1a1aa&line=a78bfa&point=e4e4e7&area=true&area_color=312e81&hide_border=true&custom_title=Contribution%20Timeline" alt="GitHub contribution timeline"/>
+<img width="100%" src="https://ghchart.rshah.org/8b5cf6/amanazads" alt="GitHub contribution heatmap"/>
 </a>
 
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amanazads&show_icons=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=a78bfa&border_color=27272a&border_radius=10&hide_rank=true" alt="GitHub statistics"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=amanazads&background=18181B&border=27272A&ring=A78BFA&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=A1A1AA&dates=71717A&currStreakNum=FAFAFA&sideNums=FAFAFA&border_radius=10" alt="Contribution streak"/>
-
-<br/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanazads&theme=github_dark" alt="GitHub activity summary"/>
-
 </div>
-
-<details>
-<summary><b>Language distribution and coding activity</b></summary>
-
-<br/>
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanazads&theme=github_dark" alt="Repositories per language"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amanazads&theme=github_dark" alt="Most committed languages"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanazads&theme=github_dark" alt="Contribution statistics"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amanazads&theme=github_dark&utcOffset=5.5" alt="Coding activity by time"/>
-
-</div>
-
-</details>
 
 ---
 
-<sub>08 / REPOSITORY MONITOR</sub>
+## 📡 Live repository monitor
 
-## Public project signals.
+| Project | Latest commit | Primary language | Stars |
+|:---|:---:|:---:|:---:|
+| 💜 [AgentPay](https://github.com/amanazads/AgentPay) | ![](https://img.shields.io/github/last-commit/amanazads/AgentPay?style=flat-square&color=8b5cf6) | ![](https://img.shields.io/github/languages/top/amanazads/AgentPay?style=flat-square) | ![](https://img.shields.io/github/stars/amanazads/AgentPay?style=flat-square&color=8b5cf6) |
+| 💙 [ResolveAI](https://github.com/amanazads/Resolve-AI) | ![](https://img.shields.io/github/last-commit/amanazads/Resolve-AI?style=flat-square&color=06b6d4) | ![](https://img.shields.io/github/languages/top/amanazads/Resolve-AI?style=flat-square) | ![](https://img.shields.io/github/stars/amanazads/Resolve-AI?style=flat-square&color=06b6d4) |
+| 🧡 [IndicGuard](https://github.com/amanazads/IndicGuard) | ![](https://img.shields.io/github/last-commit/amanazads/IndicGuard?style=flat-square&color=f59e0b) | ![](https://img.shields.io/github/languages/top/amanazads/IndicGuard?style=flat-square) | ![](https://img.shields.io/github/stars/amanazads/IndicGuard?style=flat-square&color=f59e0b) |
+| 💗 [FlashBites](https://github.com/amanazads/flashbites.shop) | ![](https://img.shields.io/github/last-commit/amanazads/flashbites.shop?style=flat-square&color=ec4899) | ![](https://img.shields.io/github/languages/top/amanazads/flashbites.shop?style=flat-square) | ![](https://img.shields.io/github/stars/amanazads/flashbites.shop?style=flat-square&color=ec4899) |
 
-| Repository | Latest commit | Language | Stars |
-|:---|:---|:---|:---|
-| [AgentPay](https://github.com/amanazads/AgentPay) | ![](https://img.shields.io/github/last-commit/amanazads/AgentPay?style=flat-square&color=18181b) | ![](https://img.shields.io/github/languages/top/amanazads/AgentPay?style=flat-square&color=18181b) | ![](https://img.shields.io/github/stars/amanazads/AgentPay?style=flat-square&color=18181b) |
-| [ResolveAI](https://github.com/amanazads/Resolve-AI) | ![](https://img.shields.io/github/last-commit/amanazads/Resolve-AI?style=flat-square&color=18181b) | ![](https://img.shields.io/github/languages/top/amanazads/Resolve-AI?style=flat-square&color=18181b) | ![](https://img.shields.io/github/stars/amanazads/Resolve-AI?style=flat-square&color=18181b) |
-| [IndicGuard](https://github.com/amanazads/IndicGuard) | ![](https://img.shields.io/github/last-commit/amanazads/IndicGuard?style=flat-square&color=18181b) | ![](https://img.shields.io/github/languages/top/amanazads/IndicGuard?style=flat-square&color=18181b) | ![](https://img.shields.io/github/stars/amanazads/IndicGuard?style=flat-square&color=18181b) |
-| [FlashBites](https://github.com/amanazads/flashbites.shop) | ![](https://img.shields.io/github/last-commit/amanazads/flashbites.shop?style=flat-square&color=18181b) | ![](https://img.shields.io/github/languages/top/amanazads/flashbites.shop?style=flat-square&color=18181b) | ![](https://img.shields.io/github/stars/amanazads/flashbites.shop?style=flat-square&color=18181b) |
-
-<sub>Public GitHub data, refreshed by external providers
-and subject to caching.</sub>
+<sub>Charts and repository signals use public GitHub data and may be cached by their providers.</sub>
 
 ---
 
-<sub>09 / FIELD NOTES</sub>
+## 🔬 Research & development workbench
 
-## Ideas I'm exploring.
+```mermaid
+mindmap
+  root((Engineering R&D))
+    Artificial Intelligence
+      Autonomous Agents
+      RAG Systems
+      LLM Evaluation
+      Multilingual AI Safety
+    Backend Systems
+      Distributed Systems
+      Idempotency
+      Database Internals
+      Event-Driven Architecture
+    Product Engineering
+      Full-Stack Applications
+      Real-Time Systems
+      Performance Optimization
+    Infrastructure
+      Cloud Architecture
+      CI/CD
+      Developer Tooling
+```
 
-<table width="100%">
+---
+
+## 🌱 Open source & community
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>RESEARCH DIRECTION / 01</sub>
+### 🟣 GirlScript Summer of Code 2024
 
-### Reliable autonomous agents
+**Project Administrator & Mentor**
 
-Exploring how AI systems can perform useful actions
-without giving probabilistic models unrestricted
-control over critical operations.
-
-`Agentic AI` `Policies` `Tool Execution`
+- Mentored 50+ contributors
+- Reviewed pull requests
+- Supported React and Node.js onboarding
+- Guided Git and GitHub workflows
 
 </td>
 <td width="50%" valign="top">
 
-<sub>RESEARCH DIRECTION / 02</sub>
+### 🟠 Hacktoberfest 2024
 
-### Distributed backend systems
+**Open-Source Contributor**
 
-Exploring caching, concurrency, idempotency,
-failure recovery and event-driven architecture.
-
-`Backend` `Reliability` `Infrastructure`
+- 10+ merged pull requests
+- Contributions across multiple repositories
+- Collaborative software development
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>RESEARCH DIRECTION / 03</sub>
+### 🔵 Google Developer Groups
 
-### Multilingual AI evaluation
+**Android Lead**
 
-Understanding how model behavior changes across
-languages, cultural contexts and adversarial inputs.
-
-`LLM Safety` `Evaluation` `Benchmarks`
+- Developer community involvement
+- Google I/O Extended participation
 
 </td>
 <td width="50%" valign="top">
 
-<sub>RESEARCH DIRECTION / 04</sub>
+### 🟢 Technical Communities
 
-### Developer experience
-
-Exploring tools and workflows that help engineers
-build, debug and maintain software more effectively.
-
-`Developer Tools` `Automation` `DX`
+- Zeitgeist, IIT Ropar — Campus Ambassador
+- E-Summit, IIT Indore
+- DevCraft Hackathon
 
 </td>
 </tr>
@@ -657,70 +629,45 @@ build, debug and maintain software more effectively.
 
 ---
 
-<sub>10 / COMMUNITY</sub>
-
-## Engineering is a team sport.
-
-| Initiative | Role / Contribution |
-|:---|:---|
-| GirlScript Summer of Code 2024 | Project Administrator & Mentor |
-| Open Source Mentorship | 50+ contributors mentored |
-| Hacktoberfest 2024 | 10+ merged pull requests |
-| Google Developer Groups | Android Lead |
-| Google I/O Extended | Community participation |
-| Zeitgeist — IIT Ropar | Campus Ambassador |
-| E-Summit — IIT Indore | Community participation |
-| DevCraft | Hackathon participation |
-
----
-
-<sub>11 / BACKGROUND</sub>
-
-## Education.
+## 🎓 Education
 
 **Bachelor of Engineering — Computer Science**
 
 Panjab University · 2023–2027
 
-`Data Structures & Algorithms`
-`Object-Oriented Programming`
-`Database Management Systems`
-`Operating Systems`
-`Computer Networks`
+![DSA](https://img.shields.io/badge/Data_Structures-6366F1?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-8B5CF6?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS-06B6D4?style=flat-square)
+![OS](https://img.shields.io/badge/Operating_Systems-10B981?style=flat-square)
+![CN](https://img.shields.io/badge/Computer_Networks-F59E0B?style=flat-square)
 
 ---
 
 <div align="center">
 
-<sub>12 / NEXT CHAPTER</sub>
+## Let's build something extraordinary.
 
-# Let's build something  
-# worth building.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Build+with+purpose.;Engineer+with+curiosity.;Measure+what+matters.;Never+stop+learning." alt="Animated engineering philosophy"/>
 
-I'm open to full-stack, backend and applied AI
-engineering opportunities where I can take ownership,
-solve challenging problems and ship meaningful software.
+I'm open to opportunities in Software Engineering,
+Backend Development, Full-Stack Engineering and Applied AI.
 
 <br/>
 
 <a href="https://amanazad.dev">
-<img src="https://img.shields.io/badge/Explore_Portfolio-fafafa?style=for-the-badge&logo=vercel&logoColor=09090b" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Visit_Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/amanazads">
-<img src="https://img.shields.io/badge/Connect-18181b?style=for-the-badge&logo=linkedin&logoColor=fafafa" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:azadaman1apl@gmail.com">
-<img src="https://img.shields.io/badge/Get_in_Touch-18181b?style=for-the-badge&logo=gmail&logoColor=fafafa" alt="Email"/>
+<img src="https://img.shields.io/badge/Send_an_Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1500&color=71717A&center=true&vCenter=true&width=650&lines=Build+with+purpose.;Measure+what+matters.;Never+stop+learning." alt="Engineering philosophy"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,25:8b5cf6,50:ec4899,75:06b6d4,100:10b981&height=140&section=footer"/>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:18181b,100:27272a&height=65&section=footer&text=AZAD%20%2F%20LABS&fontSize=15&fontColor=a1a1aa&fontAlignY=50" alt="Azad Labs"/>
-
-<sub>© Aman Azad · Engineering portfolio · Continuously evolving.</sub>
+<sub>© Aman Azad · Software Engineer · Built with curiosity.</sub>
 
 </div>
